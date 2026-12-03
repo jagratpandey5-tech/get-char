@@ -1,13 +1,8 @@
-
-
 #include <stdio.h>
-
 int main() {
-int a= 6;
-printf("example of -- oprator");
-printf("\n%d",a--);
-printf("\n%d",a);
-printf("\n%d",--a);
-printf("\n%d",a);
-    return 0;
+char ch;
+printf("enter a character:");
+ch=getchar();
+printf("you enter:%c",ch);
+return 0;
 }
